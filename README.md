@@ -14,7 +14,7 @@ A python library-data project that stores books, authors, publishers and related
 - main.py — runs the SQL script (Library.sql) to build the database and demonstrates loading tables into model instances.
 ---
 
-## How to run
+## How to run it
 
 Requirements
 - Python 3.8+ (uses builtin sqlite3 and datetime). No external pip packages required.
