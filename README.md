@@ -80,6 +80,7 @@ Removes the author with id 5.
 Fails if referenced by any book.
 
 #### Insert a book 
+
 `insert book "Meow" 2041 [1,2] Adult 2021-07-15 [4,5] 19.99 [1] 3 [1] [2] [1,3]`  
 Requires strict ordering of title, code, lists, age group, date, price, publisher.  
 Multi-value fields must be JSON arrays.
